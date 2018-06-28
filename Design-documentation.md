@@ -12,4 +12,8 @@ The SDK validation tool performs 4 types of validation:
 
 In order to be able to generate business rules from a YAML file we used an existing project to handle the rule generation and execution. After considering several projects [business-rules](https://github.com/venmo/business-rules) was chosen as it allows the creation of a complete set of rules which meets the requirements for this new feature.  
 
+The figure below depicts the general diagram of the custom rule feature. The file containing the rules is a YAML which is the parsed as a JSON file (note the JSON is a subset of YAML) and then passed as a parameter in the rule engine.
+ 
+![Custom rule diagram](https://github.com/sonata-nfv/tng-sdk-validation/wiki/images/custom_rules_diagram.png)
 
+The custom validator gets the relevant information from the descriptor and stores it in a set of variables and actions allowed for the descriptor. In our case the actions allowed are `raise_error()` and `raise_warning()`.
