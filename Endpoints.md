@@ -2,7 +2,7 @@
 
 The end-points exposed by the API are as follows:
 
- * ### /validations:
+* ### /validations:
 
   * [POST]: request validation of a descriptor. The type of the descriptor, type of validation... should be specified in the string query of the request.
   * [GET]: return all the validations stored in cache. Returns 404 if there are no validations in the cache.
