@@ -14,10 +14,10 @@ The end-points exposed by the API are as follows:
   * [DELETE]: delete the validation (with the id specified by validationID) object from the cache. If the validation with id required doesn't exist the API will return 404.
 
 * ### /validations/<string:validationId>/topology: 
-  [still working in it]
+  [still working on it]
 
 * ### /validations/<string:validationId>/fwgraphs:
-  [still working in it]
+  [still working on it]
 
 * ### /resources:
 
