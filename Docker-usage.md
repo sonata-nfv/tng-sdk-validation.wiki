@@ -1,5 +1,5 @@
 The validator can be used inside a Docker container in API mode. A Dockerfile is present in the folder of the project with all needed intructions to build the image and run the API.
-When the container is created it will be listening at port 5001.
+When the container is created it will be listening at **PORT 5001**.
 
 ```
 #create the docker image
