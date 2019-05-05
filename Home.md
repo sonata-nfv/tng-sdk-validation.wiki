@@ -5,7 +5,7 @@ Welcome to the tng-sdk-validation wiki! This component is used to verify the val
 This is the home page of the 5GTANGO SDK Validation tool.The main function of the SDK validation tool is to check if the different types of file descriptors used along the project are valid and, therefore they will create working and properly built systems. For this, validator bases his work on the descriptor schemas defined in [tng-schema](https://github.com/sonata-nfv/tng-schema/wiki).
 
 ## Table of contents
-* [Introduction]
+* [Introduction](https://github.com/sonata-nfv/tng-sdk-validation/wiki/Introduction)
 * [Descriptor files supported]
 * [Types of validations]
 * [CLI documentation]
