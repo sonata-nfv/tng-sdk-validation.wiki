@@ -6,7 +6,7 @@ This is the home page of the 5GTANGO SDK Validation tool.The main function of th
 
 ## Table of contents
 * [Introduction](https://github.com/sonata-nfv/tng-sdk-validation/wiki/Introduction)
-* [Descriptor files supported]
+* [Descriptor files supported](https://github.com/sonata-nfv/tng-sdk-validation/wiki/Descriptor-files-supported)
 * [Types of validations]
 * [CLI documentation]
 * [API documentation]
