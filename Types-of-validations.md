@@ -4,7 +4,7 @@ The `tng-sdk-validate` tool can validate descriptors in four levels
 * Integrity `-i`
 * Topology `-t`
 * Custom rules `-c`
-* **`Note`:** Topology validation only can be used in VNFD and NSD due to the rest of descriptors do not form internal networks.
+* `Note`: Topology validation only can be used in VNFD and NSD due to the rest of descriptors do not form internal networks.
 
 Every level includes the previous, i.e. if integrity validation is selected, the tool will check syntax first. In the same way, if topology is selected, syntax and integrity will be checked first.
 ## Syntax
@@ -18,6 +18,22 @@ jsonschema.validate(descriptor, schema)
 ```
 
 ## Integrity
+Integrity validation checks that all the fields have correct values. Duplicated ID in fields, time durations with negative values, two units using the same PORT...
+```
+#Example of YML that will pass the syntax validation but not the integrity validation
+connection_points:
+  - id: "mgmt"
+    interface: "ipv4"
+    type: "management"
+  - id: "mgmt"
+    interface: "ipv4"
+    type: "management"
+  - id: "output"
+    interface: "ipv4"
+    type: "external"
+```
+Every descriptor has different fields, so the integrity validation is different in every case. It is important to mention that when `--service` validation is invoked, the tool will validate the NSD and the VNFD associated to it.
+
 ## Topology
 ## Custom rules
 
