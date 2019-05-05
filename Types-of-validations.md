@@ -20,7 +20,8 @@ jsonschema.validate(descriptor, schema)
 ## Integrity
 Integrity validation checks that all the fields have correct values. Duplicated ID in fields, time durations with negative values, two units using the same PORT...
 ```
-#Example of YML that will pass the syntax validation but not the integrity validation
+#Example of YML that will pass the syntax validation 
+#but not the integrity validation
 connection_points:
   - id: "mgmt"
     interface: "ipv4"
@@ -35,5 +36,6 @@ connection_points:
 Every descriptor has different fields, so the integrity validation is different in every case. It is important to mention that when `--service` validation is invoked, the tool will validate the NSD and the VNFD associated to it.
 
 ## Topology
+
 ## Custom rules
 
