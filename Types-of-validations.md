@@ -6,7 +6,7 @@ The `tng-sdk-validate` tool can validate descriptors in four levels
 * Custom rules
 * **`Note`:** Topology validation only can be used in VNFD and NSD due to the rest of descriptors do not form internal networks.
 
-#### Syntax
+### Syntax
 The syntax validation checks that the descriptors follow correctly the schemas. For example, it checks all the required fields in the schemas exist in the descriptors. The schemas acts as base of the descriptors, they restrict the fields which the descriptor must contain.
 
 The library **jsonschema** is used to validate the correct form of them. 
@@ -16,7 +16,7 @@ The library **jsonschema** is used to validate the correct form of them.
 jsonschema.validate(descriptor, schema)
 ```
 
-#### Integrity
-#### Topology
-#### Custom rules
+## Integrity
+## Topology
+## Custom rules
 
