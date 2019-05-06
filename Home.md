@@ -8,7 +8,7 @@ This is the home page of the 5GTANGO SDK Validation tool.The main function of th
 * [Introduction](https://github.com/sonata-nfv/tng-sdk-validation/wiki/Introduction)
 * [Descriptor files supported](https://github.com/sonata-nfv/tng-sdk-validation/wiki/Descriptor-files-supported)
 * [Types of validations](https://github.com/sonata-nfv/tng-sdk-validation/wiki/Types-of-validations)
-* [CLI documentation]
+* [CLI documentation](https://github.com/sonata-nfv/tng-sdk-validation/wiki/CLI-documentation)
 * [API documentation](https://github.com/sonata-nfv/tng-sdk-validation/wiki/API-documentation)
 * [Docker deployment](https://github.com/sonata-nfv/tng-sdk-validation/wiki/Docker-usage)
-* [Examples of usage]
+* [Examples of usage](https://github.com/sonata-nfv/tng-sdk-validation/wiki/Examples-of-usage)
