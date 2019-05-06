@@ -4,7 +4,23 @@
 
 ### API overview
 
-The API is an avolution of the API supported in the Sonata-NFV son-cli project. A new synchronous feature has been added to the API. With this new feature it is possible to validate an object an receive the validation result in the reply of the HTTP POST request. The descriptor files could be send in three different ways and will be specified in the string query by the argument 'source':
+The API is an avolution of the API supported in the Sonata-NFV son-cli project. It is necessary a **redis BSD** listening in **PORT 6379**. Some useful redis server commands.
+```
+# installation of redis server
+apt-get install redis-server
+
+# redis server listening in port 6379
+redis-server --port 6379
+
+# check if redis is active. The message will be 
+# PONG if redis is active
+redis-cli ping
+
+# stop and start redis
+/etc/init.d/redis-server stop
+/etc/init.d/redis-server start
+``` 
+A new synchronous feature has been added to the API. With this new feature it is possible to validate an object an receive the validation result in the reply of the HTTP POST request. The descriptor files could be send in three different ways and will be specified in the string query by the argument 'source':
 
 * local: the descriptor is stored in the local file system. In this case, the location of the descriptor should be specified in the string query by the argument 'path'. Example:
 
