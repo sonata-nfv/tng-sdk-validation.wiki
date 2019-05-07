@@ -23,6 +23,6 @@ Currently the following arguments are supported by the tool.
 ## Individual/Bulk validation
 To perform an individual descriptor validation is only needed the previous parameters but there are one exception. If integrity/topology/custom rules with Service is chosen, it is necessary to use the argument `--dpath`. Dpath is the path to the VNFD which are referenced in the NSD.
 
-To perform a bulk validation it is necessary to use always the argument --dpath with the path to the folder.
+To perform a bulk validation it is necessary to use always the argument `--dpath` with the path to the folder.
 
 `Note:` To perform the bulk validation and service validation it is necessary to introduce the parameter ` --dext` too. This parameter represents the descriptor extension (yml).
