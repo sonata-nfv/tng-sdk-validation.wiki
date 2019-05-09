@@ -3,6 +3,7 @@
 # Syntax validation of individual/folder function descriptor
 tng-sdk-validate -s --function path/to/function_descriptor
 tng-sdk-validate -s --function path/to/function_descriptor_folder/
+
 # Integrity validation of individual/folder function descriptor
 tng-sdk-validate -i --function path/to/function_descriptor
 tng-sdk-validate -i --function path/to/function_descriptor_folder/
