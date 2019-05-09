@@ -60,13 +60,13 @@ tng-sdk-validate -i --slice path/to/slice_descriptor
 tng-sdk-validate -i --slice path/to/slice_descriptor_folder/
 ```
 
-# NSTD validation
+# RPD validation
 ```
-# Syntax validation of individual/folder slice descriptor
-tng-sdk-validate -s --slice path/to/slice_descriptor
-tng-sdk-validate -s --slice path/to/slice_descriptor_folder/
+# Syntax validation of individual/folder runtime policy descriptor
+tng-sdk-validate -s --policy path/to/policy_descriptor
+tng-sdk-validate -s --policy path/to/policy_descriptor_folder/
 
 # Integrity validation of individual/folder slice descriptor
-tng-sdk-validate -i --slice path/to/slice_descriptor
-tng-sdk-validate -i --slice path/to/slice_descriptor_folder/
+tng-sdk-validate -i --policy path/to/policy_descriptor
+tng-sdk-validate -i --policy path/to/policy_descriptor_folder/
 ```
