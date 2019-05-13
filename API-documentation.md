@@ -1,4 +1,8 @@
-The API is an avolution of the API supported in the Sonata-NFV son-cli project. It is necessary a **redis BSD** listening in **PORT 6379**. Some useful redis server commands.
+The API is an evolution of the API supported in the Sonata-NFV son-cli project. 
+
+## Requirements
+It is necessary a **Redis BSD** listening in **PORT 6379**. Some useful Redis server commands:
+
 ```
 # installation of redis server
 apt-get install redis-server
