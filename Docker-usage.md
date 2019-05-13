@@ -21,4 +21,4 @@ Validator started as an API in IP: 127.0.0.1 and port 5001
 2019-05-09 15:45:27 [WARNING] [werkzeug]  * Debugger is active!
 2019-05-09 15:45:27 [INFO] [werkzeug]  * Debugger PIN: 114-383-370
 ```
-`Note`: In the previous example the parameter `-d` is not present due to it activate **detach mode**, which does not show the console outputs of the container.
+**Note**: In the previous example the parameter `-d` is not present due to it activate **detach mode**, which does not show the console outputs of the container.
