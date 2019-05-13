@@ -4,14 +4,17 @@ The `tng-sdk-validate` tool can validate descriptors in four levels
 * Integrity `-i`
 * Topology `-t`
 * Custom rules `-c`
-* `Note`: Topology validation only can be used in VNFD and NSD due to the rest of descriptors do not form internal networks.
 
 Every level includes the previous, i.e. if integrity validation is selected, the tool will check syntax first. In the same way, if topology is selected, syntax and integrity will be checked first.
+
+**Note**: Topology validation can only be used in VNFD and NSD since the rest of descriptors do not form internal networks.
+
 ## Syntax
 The syntax validation checks that the descriptors follow correctly the schemas. For example, it checks all the required fields in the schemas exist in the descriptors. The schemas acts as base of the descriptors, they restrict the fields which the descriptor must contain.
 
 The library **jsonschema** is used to validate the correct form of them. 
-* `Note:` Although the descriptors are in YAML format, it is possible to validate them with jsonschema because JSON is a subset of YAML. 
+
+**Note**: Although the descriptors are in YAML format, it is possible to validate them with jsonschema because JSON is a subset of YAML. 
 
 ```
 jsonschema.validate(descriptor, schema)
@@ -36,13 +39,15 @@ connection_points:
 Every descriptor has different fields, so the integrity validation is different in every case. It is important to mention that when `--service` validation is invoked, the tool will validate the NSD and the VNFD associated to it.
 
 ## Topology
-The function of the topology validation is check the sub-networks formed inside VNFD and NSD. The VNFD are composed by smaller units called **virtual deployment units**. In the same way, the NSD are composed by VNFDs.
-The topology problems are related with problems with the connectivity among VDUs (in the VNFD case) and among VNFD (in the NSD case). Some problems which will be checked are
+The function of the topology validation is to check the sub-networks formed inside VNFD and NSD. The VNFD are composed by smaller units called **virtual deployment units**. In the same way, the NSD are composed by VNFDs.
+The topology problems are related with problems with the connectivity among VDUs (in the VNFD case) and among VNFD (in the NSD case). Some problems which will be checked are:
+
 * There are not isolated units (i.e. all the connection points (CP) are not in use).
 * There are not CP in use which are not defined.
 * There are not loops in the network
 * There are not cycles in the network
-   * `Note`: Cycles only will be checked if virtual links are used.
+
+**Note**: Cycles only will be checked if virtual links are used.
 
 ## Custom rules
 
