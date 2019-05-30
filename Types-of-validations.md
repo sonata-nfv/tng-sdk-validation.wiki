@@ -68,19 +68,20 @@ The YAML file that contains the rules has to have the format:
         error_text: Text error
 ```
 _name_condition_ field must be:
-* vdu_resource_requirements_ram_size
-* vdu_resource_requirements_ram_size_unit
-* vdu_resource_requirements_cpu_vcpus
-* vdu_resource_requirements_storage_size
-* vdu_resource_requirements_storage_size_unit
-* vdu_resource_requirements_network_network_interface_bandwidth
-* vdu_resource_requirements_network_network_interface_bandwidth_unit
+* `vdu_resource_requirements_ram_size`
+* `vdu_resource_requirements_ram_size_unit`
+* `vdu_resource_requirements_cpu_vcpus`
+* `vdu_resource_requirements_storage_size`
+* `vdu_resource_requirements_storage_size_unit`
+* `vdu_resource_requirements_network_network_interface_bandwidth`
+* `vdu_resource_requirements_network_network_interface_bandwidth_unit`
 
-_operator_ field must be:
-* equal_to
+If the rules were numeric (size/bandwidth), _operator_ must be:
+* `equal_to
 * greater_than
 * less_than
 * greater_than_or_equal_to
 * less_than_or_equal_to
-or
-* equal_to (in case of choose the unit option)
+
+If the rules were string type (size unit/ bandwidth unit), _operator_ must be:
+* equal_to
