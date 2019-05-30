@@ -67,15 +67,20 @@ The YAML file that contains the rules has to have the format:
       params:
         error_text: Text error
 ```
-Name condition field must be one of:
-Related to unit RAM memory
+_name_condition_ field must be:
 * vdu_resource_requirements_ram_size
 * vdu_resource_requirements_ram_size_unit
-Related to number of CPUs 
 * vdu_resource_requirements_cpu_vcpus
-Related to storage size
 * vdu_resource_requirements_storage_size
 * vdu_resource_requirements_storage_size_unit
-Related to bandwidth
 * vdu_resource_requirements_network_network_interface_bandwidth
 * vdu_resource_requirements_network_network_interface_bandwidth_unit
+
+_operator_ field must be:
+* equal_to
+* greater_than
+* less_than
+* greater_than_or_equal_to
+* less_than_or_equal_to
+or
+* equal_to (in case of choose the unit option)
