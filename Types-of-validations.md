@@ -10,7 +10,8 @@ Every level includes the previous, i.e. if integrity validation is selected, the
 **Note**: Topology validation can only be used in VNFD and NSD since the rest of descriptors do not form internal networks.
 
 ## Syntax
-The syntax validation checks that the descriptors follow correctly the schemas. For example, it checks all the required fields in the schemas exist in the descriptors. The schemas acts as base of the descriptors, they restrict the fields which the descriptor must contain.
+The syntax validation checks that the descriptors follow correctly the schemas. For example, it checks all the required fields in the schemas exist in the descriptors. It is necessary to use the following statement to invoke the custom rule validation.
+
 
 The library **jsonschema** is used to validate the correct form of them. 
 
@@ -50,4 +51,31 @@ The topology problems are related with problems with the connectivity among VDUs
 **Note**: Cycles only will be checked if virtual links are used.
 
 ## Custom rules
-
+In the **custom rules** case, the user can decide rules which the validator must check. Currently, the only rules related with VNFD are supported. It is necessary to use the following statement.
+```
+tng-sdk-validate -c --<type_of_descriptor> <path/to/descriptor> --cfile <path/to/custom_rules_yaml>
+```
+The YAML file that contains the rules has to have the format:
+```
+- conditions:
+    all:
+      - name: name_condition
+        operator: action
+        value: value
+  actions:
+    - name: raise_error
+      params:
+        error_text: Text error
+```
+Name condition field must be one of:
+Related to unit RAM memory
+* vdu_resource_requirements_ram_size
+* vdu_resource_requirements_ram_size_unit
+Related to number of CPUs 
+* vdu_resource_requirements_cpu_vcpus
+Related to storage size
+* vdu_resource_requirements_storage_size
+* vdu_resource_requirements_storage_size_unit
+Related to bandwidth
+* vdu_resource_requirements_network_network_interface_bandwidth
+* vdu_resource_requirements_network_network_interface_bandwidth_unit
