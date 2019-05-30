@@ -60,12 +60,12 @@ The YAML file that contains the rules has to have the format:
 - conditions:
     all:
       - name: name_condition
-        operator: action
-        value: value
+        operator: action 
+        value: value # value to compare
   actions:
     - name: raise_error
       params:
-        error_text: Text error
+        error_text: Text error # message that the validator will show if the condition is not accomplish
 ```
 _name_condition_ field must be:
 * `vdu_resource_requirements_ram_size`
@@ -77,11 +77,11 @@ _name_condition_ field must be:
 * `vdu_resource_requirements_network_network_interface_bandwidth_unit`
 
 If the rules were numeric (size/bandwidth), _operator_ must be:
-* `equal_to
-* greater_than
-* less_than
-* greater_than_or_equal_to
-* less_than_or_equal_to
+* `equal_to`
+* `greater_than`
+* `less_than`
+* `greater_than_or_equal_to`
+* `less_than_or_equal_to`
 
 If the rules were string type (size unit/ bandwidth unit), _operator_ must be:
-* equal_to
+* `equal_to`
