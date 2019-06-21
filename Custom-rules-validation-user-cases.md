@@ -50,8 +50,32 @@ Check the number of CPUs availables in every VDU. ([field in schema](https://git
 ```
 ### vdu_resource_requirements_storage_size
 Check the amount of storage in VDUs ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L382))
+```
+# Example
+- conditions:
+    all:
+      - name: vdu_resource_requirements_storage_size
+        operator: less_than_or_equal_to
+        value: 4
+  actions:
+    - name: raise_error
+      params:
+        error_text: The size of storage must be higher than 4!
+```
 ### vdu_resource_requirements_storage_size_unit
 Check the unit of storage ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L382))
+```
+# Example
+- conditions:
+    all:
+      - name: vdu_resource_requirements_storage_size_unit
+        operator: equal_to
+        value: GB
+  actions:
+    - name: raise_error
+      params:
+        error_text: The unit of storage must be MB!
+```
 ### vdu_resource_requirements_network_network_interface_bandwidth
 Check the number the amount of bandwidth needed ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L401))
 ### vdu_resource_requirements_network_network_interface_bandwidth_unit
