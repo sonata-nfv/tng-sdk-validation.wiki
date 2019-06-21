@@ -1,0 +1,1 @@
+The custom rules validation supports the following cases:
