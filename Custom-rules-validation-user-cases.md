@@ -78,9 +78,24 @@ Check the unit of storage ([field in schema](https://github.com/sonata-nfv/tng-s
 ```
 ### vdu_resource_requirements_network_network_interface_bandwidth
 Check the number the amount of bandwidth needed ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L401))
+```
+# Example
+- conditions:
+    all:
+      - name: vdu_resource_requirements_network_network_interface_bandwidth
+        operator: less_than_or_equal_to
+        value: 4
+  actions:
+    - name: raise_error
+      params:
+        error_text: The bandwidth must be higher than 4!
+```
 ### vdu_resource_requirements_network_network_interface_bandwidth_unit
 Check the unit of bandwidth ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L406))
+```
+# Example
 
+```
 ### vdu_vm_resource_format
 Check the format of virtualization used ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L248))
 ```
@@ -94,5 +109,5 @@ Check the format of virtualization used ([field in schema](https://github.com/so
   actions:
     - name: raise_error
       params:
-        error_text: El método de virtualización debe ser Docker!
+        error_text: The vm format must be docker!
 ```
