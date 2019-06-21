@@ -49,13 +49,13 @@ Check the number of CPUs availables in every VDU. ([field in schema](https://git
         error_text: The number of CPUs must be higher than 2!
 ```
 ### vdu_resource_requirements_storage_size
-Check the amount of storage in VDUs ([field in schema][https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L382])
+Check the amount of storage in VDUs ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L382))
 ### vdu_resource_requirements_storage_size_unit
-Check the unit of storage ([field in schema][https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L382])
+Check the unit of storage ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L382))
 ### vdu_resource_requirements_network_network_interface_bandwidth
-Check the number the amount of bandwidth needed ([field in schema][https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L401])
+Check the number the amount of bandwidth needed ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L401))
 ### vdu_resource_requirements_network_network_interface_bandwidth_unit
-Check the unit of bandwidth ([field in schema][https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L406])
+Check the unit of bandwidth ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L406))
 
 ### vdu_vm_resource_format
-Check the format of virtualization used ((field in schema)[https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L248])
+Check the format of virtualization used ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L248))
