@@ -59,3 +59,16 @@ Check the unit of bandwidth ([field in schema](https://github.com/sonata-nfv/tng
 
 ### vdu_vm_resource_format
 Check the format of virtualization used ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L248))
+```
+# Example
+# rule 3 - format of virtualization
+- conditions:
+    all:
+      - name: vdu_vm_resource_format
+        operator: equal_to
+        value: "qcow2"
+  actions:
+    - name: raise_error
+      params:
+        error_text: El método de virtualización debe ser Docker!
+```
