@@ -94,13 +94,20 @@ Check the number the amount of bandwidth needed ([field in schema](https://githu
 Check the unit of bandwidth ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L406))
 ```
 # Example
-
+- conditions:
+    all:
+      - name: vdu_resource_requirements_network_network_interface_bandwidth_unit
+        operator: equal_to
+        value: bps
+  actions:
+    - name: raise_error
+      params:
+        error_text: The unit of bandwidth must be kbps!
 ```
 ### vdu_vm_resource_format
 Check the format of virtualization used ([field in schema](https://github.com/sonata-nfv/tng-schema/blob/77094e585d5307d89be24a8c627de7cf60326cb2/function-descriptor/vnfd-schema.yml#L248))
 ```
 # Example
-# rule 3 - format of virtualization
 - conditions:
     all:
       - name: vdu_vm_resource_format
