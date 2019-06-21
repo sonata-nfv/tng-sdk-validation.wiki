@@ -85,3 +85,5 @@ If the rules were numeric (size/bandwidth), _operator_ must be:
 
 If the rules were string type (size unit/ bandwidth unit), _operator_ must be:
 * `equal_to`
+
+Examples of custom rules can be found in [samples](https://github.com/sonata-nfv/tng-sdk-validation/tree/master/src/tngsdk/validation/samples).
