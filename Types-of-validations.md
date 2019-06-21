@@ -75,6 +75,7 @@ _name_condition_ field must be:
 * `vdu_resource_requirements_storage_size_unit`
 * `vdu_resource_requirements_network_network_interface_bandwidth`
 * `vdu_resource_requirements_network_network_interface_bandwidth_unit`
+* `vdu_vm_resource_format`
 
 If the rules were numeric (size/bandwidth), _operator_ must be:
 * `equal_to`
