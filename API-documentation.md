@@ -55,6 +55,12 @@ headers = {'Content-Type': m.content_type}
 response = self.app.post(url, headers=headers, data=m)
 ```
 
+If higher level of validation is required it is necessary to send all the levels in the query stream parameters, i.e.
+
+```
+syntax=true&integrity=true&topology=true
+```
+
 ### Synchronous queries
 
 In order to get a synchronous result the query string parameter sync=true must be added. This means that if the 200OK reply will contain the result of the validation process. If the sync parameter is not added or is false then the request is processed asynchronously. In any case the validation resource is created so its result can be checked at any moment. Example of synchronous validation request:
